@@ -1,58 +1,48 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
-  <!-- Home Page -->
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>1.0</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- Pagine Principali -->
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.8</priority>
-  </url>
+    <!-- HOMEPAGE -->
+    <url>
+        <loc>https://fpcorse.it/</loc>
+    </url>
 
-  <!-- Sezione Blog -->
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://fpcorse.it</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.7</priority>
-  </url>
+    <!-- PAGINE PRINCIPALI -->
+    <url>
+        <loc>https://fpcorse.it/Team.html</loc>
+    </url>
+
+    <url>
+        <loc>https://fpcorse.it/Calendario.html</loc>
+    </url>
+
+    <url>
+        <loc>https://fpcorse.it/Stagione-2026.html</loc>
+    </url>
+
+    <!-- BLOG -->
+    <url>
+        <loc>https://fpcorse.it/blog/blog.html</loc>
+    </url>
+
+    <url>
+        <loc>https://fpcorse.it/blog/post-1.html</loc>
+    </url>
+
+    <url>
+        <loc>https://fpcorse.it/blog/post-2.html</loc>
+    </url>
+
+    <url>
+        <loc>https://fpcorse.it/blog/post-3.html</loc>
+    </url>
+
+    <url>
+        <loc>https://fpcorse.it/blog/post-4.html</loc>
+    </url>
+
+    <url>
+        <loc>https://fpcorse.it/blog/post-5.html</loc>
+    </url>
+
 </urlset>
