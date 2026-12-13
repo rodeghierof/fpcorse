@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Calendario CIV Junior 2027 – FP Corse</title>
     <meta name="description" content="Il calendario ufficiale del CIV Junior 2027: date e circuiti delle gare di FP Corse." />
-    <link rel="canonical" href="https://rodeghierof.github.io/fpcorse/Calendario.html" />
+    <link rel="canonical" href="https://fpcorse.it/Calendario.html" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,7 +22,6 @@
         img { max-width: 100%; display: block; }
         .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
 
-        /* ===== NAVBAR ===== */
         .navbar { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 0.8rem 0; background: rgba(10, 10, 10, 0.9); border-bottom: 1px solid rgba(230, 57, 0, 0.15); transition: background 0.3s ease; }
         .navbar.scrolled { background: rgba(10, 10, 10, 0.96); box-shadow: 0 8px 40px rgba(0, 0, 0, 0.7); }
         .navbar .container { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
@@ -43,14 +42,12 @@
         .hamburger.active span:nth-child(2) { opacity: 0; }
         .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(6px, -6px); }
 
-        /* ===== PAGE HEADER ===== */
         .page-header { padding: 2rem 0 1.5rem; text-align: center; }
         .page-header .tag { display: inline-block; font-family: 'Orbitron', sans-serif; font-weight: 600; font-size: 0.6rem; letter-spacing: 3px; text-transform: uppercase; color: #ff6a00; background: rgba(230, 57, 0, 0.08); padding: 0.2rem 1rem; border-radius: 50px; border: 1px solid rgba(230, 57, 0, 0.1); margin-bottom: 0.4rem; }
         .page-header h1 { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: clamp(1.8rem, 5vw, 3.2rem); text-transform: uppercase; letter-spacing: 2px; line-height: 1.1; }
         .page-header h1 .highlight { background: linear-gradient(135deg, #ff6a00, #e63900); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
         .page-header p { color: #999; max-width: 500px; margin: 0.4rem auto 0; font-size: 0.95rem; }
 
-        /* ===== LEGENDA ===== */
         .legend-bar { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; padding: 0.8rem 0 1.5rem; border-bottom: 1px solid rgba(255, 255, 255, 0.05); margin-bottom: 1.5rem; }
         .legend-item { display: flex; align-items: center; gap: 0.4rem; font-size: 0.7rem; font-weight: 500; color: #999; text-transform: uppercase; letter-spacing: 0.5px; }
         .legend-item .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
@@ -58,7 +55,6 @@
         .legend-item .dot.current-dot { background: linear-gradient(135deg, #ff6a00, #e63900); }
         .legend-item .dot.upcoming-dot { background: #ff6a00; }
 
-        /* ===== CALENDARIO ===== */
         .calendar-section { padding: 0 0 2rem; }
         .calendar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
         .race-card { background: rgba(255, 255, 255, 0.03); border-radius: 14px; padding: 1.2rem 1.2rem 1rem; border: 1px solid rgba(255, 255, 255, 0.06); transition: transform 0.2s ease; position: relative; }
@@ -203,41 +199,17 @@
             }
 
             var races = [{
-                code: 'R01',
-                date: '2027-05-23',
-                track: 'Autodromo di Modena',
-                location: 'Modena, Italia',
-                results: null
+                code: 'R01', date: '2027-05-23', track: 'Autodromo di Modena', location: 'Modena, Italia', results: null
             }, {
-                code: 'R02',
-                date: '2027-07-18',
-                track: "Autodromo dell'Umbria",
-                location: 'Magione (PG), Italia',
-                results: null
+                code: 'R02', date: '2027-07-18', track: "Autodromo dell'Umbria", location: 'Magione (PG), Italia', results: null
             }, {
-                code: 'R03',
-                date: '2027-08-01',
-                track: 'Autodromo di Ortona',
-                location: 'Ortona (CH), Italia',
-                results: null
+                code: 'R03', date: '2027-08-01', track: 'Autodromo di Ortona', location: 'Ortona (CH), Italia', results: null
             }, {
-                code: 'R04',
-                date: '2027-08-29',
-                track: 'Autodromo di Viterbo',
-                location: 'Viterbo, Italia',
-                results: null
+                code: 'R04', date: '2027-08-29', track: 'Autodromo di Viterbo', location: 'Viterbo, Italia', results: null
             }, {
-                code: 'R05',
-                date: '2027-09-12',
-                track: 'Circuito di Cremona',
-                location: 'Cremona, Italia',
-                results: null
+                code: 'R05', date: '2027-09-12', track: 'Circuito di Cremona', location: 'Cremona, Italia', results: null
             }, {
-                code: 'R06',
-                date: '2027-09-26',
-                track: 'Autodromo di Varano',
-                location: "Varano de' Melegari (PR), Italia",
-                results: null
+                code: 'R06', date: '2027-09-26', track: 'Autodromo di Varano', location: "Varano de' Melegari (PR), Italia", results: null
             }];
 
             function getRaceStatus(dateStr) {

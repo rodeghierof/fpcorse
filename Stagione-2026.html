@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Stagione 2026 FP Corse – Resoconti gare CIV Junior</title>
     <meta name="description" content="Leggi i resoconti completi delle gare del CIV Junior 2026: Magione, Modena, Viterbo e Varano. Risultati e foto di Dario Scibilia e Christian Bianchi." />
-    <link rel="canonical" href="https://rodeghierof.github.io/fpcorse/Stagione-2026.html" />
+    <link rel="canonical" href="https://fpcorse.it/Stagione-2026.html" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,7 +29,6 @@
             ::-webkit-scrollbar-thumb:hover { background: #cc3300; }
         }
 
-        /* ===== NAVBAR ===== */
         .navbar { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 0.8rem 0; background: rgba(10, 10, 10, 0.9); border-bottom: 1px solid rgba(230, 57, 0, 0.15); transition: background 0.3s ease; }
         .navbar.scrolled { background: rgba(10, 10, 10, 0.96); box-shadow: 0 8px 40px rgba(0, 0, 0, 0.7); }
         .navbar .container { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
@@ -50,14 +49,12 @@
         .hamburger.active span:nth-child(2) { opacity: 0; }
         .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(6px, -6px); }
 
-        /* ===== PAGE HEADER ===== */
         .page-header { padding: 8rem 0 2.5rem; text-align: center; position: relative; }
         .page-header .tag { display: inline-block; font-family: 'Orbitron', sans-serif; font-weight: 600; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; color: #ff6a00; background: rgba(230, 57, 0, 0.08); padding: 0.3rem 1.2rem; border-radius: 50px; border: 1px solid rgba(230, 57, 0, 0.1); margin-bottom: 0.6rem; }
         .page-header h1 { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: clamp(2.2rem, 5vw, 4.2rem); text-transform: uppercase; letter-spacing: 2px; line-height: 1.1; }
         .page-header h1 .highlight { background: linear-gradient(135deg, #ff6a00, #e63900); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
         .page-header p { color: #999; max-width: 600px; margin: 0.6rem auto 0; font-size: 1rem; }
 
-        /* ===== CONTENUTO STAGIONE ===== */
         .season-section { padding: 0.5rem 0 3rem; }
         .season-intro { background: rgba(255, 255, 255, 0.03); border-radius: 16px; padding: 2rem; border: 1px solid rgba(255, 255, 255, 0.06); margin-bottom: 2.5rem; text-align: center; transition: border-color 0.3s ease; }
         .season-intro:hover { border-color: rgba(230, 57, 0, 0.15); }
@@ -75,7 +72,6 @@
         .round-card .round-location { font-size: 0.85rem; color: #999; display: flex; align-items: center; gap: 0.4rem; }
         .round-card .round-location i { color: #ff6a00; font-size: 0.7rem; }
 
-        /* ===== RISULTATI ===== */
         .round-card .race-results-detail { margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid rgba(255, 255, 255, 0.05); }
         .round-card .race-results-detail .result-label { font-size: 0.55rem; text-transform: uppercase; letter-spacing: 1.5px; color: #666; margin-bottom: 0.1rem; }
         .round-card .race-results-detail .result-label .g1-label { color: #66ccff; }
@@ -93,8 +89,27 @@
 
         .round-expand { max-height: 0; overflow: hidden; transition: max-height 0.6s ease, opacity 0.5s ease, margin 0.3s ease; opacity: 0; margin-top: 0; }
         .round-expand.open { max-height: 5000px; opacity: 1; margin-top: 1rem; }
-        .round-expand .report-text { color: #bbb; font-size: 0.95rem; line-height: 1.7; padding: 0.8rem 1rem; background: rgba(255, 255, 255, 0.02); border-radius: 12px; border-left: 2px solid rgba(230, 57, 0, 0.2); white-space: pre-wrap; word-wrap: break-word; }
+        
+        /* CSS CORRETTO PER IL TESTO DEI RESOCONTI */
+        .round-expand .report-text { 
+            color: #bbb; 
+            font-size: 0.95rem; 
+            line-height: 1.7; 
+            padding: 1rem 1.2rem; 
+            background: rgba(255, 255, 255, 0.02); 
+            border-radius: 12px; 
+            border-left: 2px solid rgba(230, 57, 0, 0.2); 
+            word-wrap: break-word; 
+            text-align: left;
+        }
+        .round-expand .report-text p {
+            margin-bottom: 1rem;
+        }
+        .round-expand .report-text p:last-child {
+            margin-bottom: 0;
+        }
         .round-expand .report-text strong { color: #fff; }
+        
         .round-expand .report-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem; margin-top: 0.8rem; }
         .round-expand .report-gallery img { border-radius: 10px; aspect-ratio: 4/3; object-fit: cover; border: 1px solid rgba(255, 255, 255, 0.05); transition: transform 0.3s ease; width: 100%; background: #1a1a1a; }
         .round-expand .report-gallery img:hover { transform: scale(1.03); }
@@ -129,7 +144,7 @@
         }
         @media (max-width: 480px) {
             .container { padding: 0 1rem; }
-            .round-expand .report-text { font-size: 0.85rem; padding: 0.6rem 0.8rem; }
+            .round-expand .report-text { font-size: 0.85rem; padding: 0.8rem; }
             .round-expand .report-gallery { grid-template-columns: 1fr; }
             .season-intro { padding: 1rem; }
             .season-intro h2 { font-size: 1.1rem; }
@@ -141,7 +156,6 @@
 </head>
 <body>
 
-    <!-- ===== NAVBAR ===== -->
     <nav class="navbar" id="navbar">
         <div class="container">
             <div class="logo-wrap">
@@ -160,7 +174,6 @@
         </div>
     </nav>
 
-    <!-- ===== PAGE HEADER ===== -->
     <section class="page-header">
         <div class="container">
             <div class="tag">CIV Junior 2026</div>
@@ -169,7 +182,6 @@
         </div>
     </section>
 
-    <!-- ===== CONTENUTO STAGIONE ===== -->
     <section class="season-section">
         <div class="container">
             <div class="season-intro">
@@ -204,25 +216,16 @@
                     </button>
                     <div class="round-expand" id="report-magione">
                         <div class="report-text">
-                            <strong>🏁 Round 1 – Magione</strong>
-
-                            Si è conclusa lo scorso weekend la prima gara di campionato.
-
-                            Dario e Christian sono riusciti entrambe a qualificarsi per la superpole (Top 10 in qualifica).
-
-                            Dario per via di un piccolo errore nell'unico giro a disposizione si aggiudica la 9 posizione in griglia di partenza.
-                            Christian fa un ottimo tempo che lo fa partire in seconda fila: P5.
-
-                            <strong>Gara 1 – 160</strong>
-                            Dario fa un ottima gara 1 ottenendo una P8 a solo 1 secondo dal primo mostrando il suo potenziale e la sua crescita, giocandosi fino all'ultimo i migliori piazzamenti.
-                            In gara 2 invece perde i primi piloti ma battaglia fino alla fine per la prima posizione nel suo gruppo concludendo in P12.
-
-                            <strong>Gara 1 – 190</strong>
-                            La gara 1 della 190 si conclude prima per via di una caduta assegnando a Christian la P5, molto vicino al 4 pilota con cui ha battagliato da inizio gara.
-                            In gara 2 si trova fin dal primo giro a giocarsi il podio con i migliori, ma conclude sempre in P5 ma a meno di mezzo secondo dal primo.
-
-                            Ringraziamo tutti coloro che hanno lavorato e ci hanno permesso di essere qui.
-                            Ci vediamo fra meno di un mese a Modena più forti ancora 🚀🚀🚀
+                            <p><strong>🏁 Round 1 – Magione</strong></p>
+                            <p>Si è conclusa lo scorso weekend la prima gara di campionato.</p>
+                            <p>Dario e Christian sono riusciti entrambe a qualificarsi per la superpole (Top 10 in qualifica).</p>
+                            <p>Dario per via di un piccolo errore nell'unico giro a disposizione si aggiudica la 9 posizione in griglia di partenza. Christian fa un ottimo tempo che lo fa partire in seconda fila: P5.</p>
+                            <p><strong>Gara 1 – 160</strong><br>
+                            Dario fa un ottima gara 1 ottenendo una P8 a solo 1 secondo dal primo mostrando il suo potenziale e la sua crescita, giocandosi fino all'ultimo i migliori piazzamenti. In gara 2 invece perde i primi piloti ma battaglia fino alla fine per la prima posizione nel suo gruppo concludendo in P12.</p>
+                            <p><strong>Gara 1 – 190</strong><br>
+                            La gara 1 della 190 si conclude prima per via di una caduta assegnando a Christian la P5, molto vicino al 4 pilota con cui ha battagliato da inizio gara. In gara 2 si trova fin dal primo giro a giocarsi il podio con i migliori, ma conclude sempre in P5 ma a meno di mezzo secondo dal primo.</p>
+                            <p>Ringraziamo tutti coloro che hanno lavorato e ci hanno permesso di essere qui.<br>
+                            Ci vediamo fra meno di un mese a Modena più forti ancora 🚀🚀🚀</p>
                         </div>
                         <div class="report-gallery">
                             <img src="images/stagione-2026/round-01-magione/1.jpeg" alt="Magione 2026 - foto 1" loading="lazy" />
@@ -254,25 +257,15 @@
                     </button>
                     <div class="round-expand" id="report-modena">
                         <div class="report-text">
-                            <strong>🏁 Round 2 – Modena</strong>
-
-                            Lo scorso weekend si è concluso il round 2 del CIV Junior Motomini all'Autodromo di Modena.
-
-                            Il weekend è stato dettato dal caldo che ci ha spinto a risolvere diversi problemi legati alla temperatura.
-
-                            <strong>Dario – Classe 160</strong>
-                            Per Dario tutto il sabato è stato molto positivo girando con tempi molto buoni fin dai primi giri, anche senza aver visto la pista per un anno.
-                            In qualifica si è aggiudicato il 7 tempo a soli 0.27s dal primo, permettendoli di partecipare alla superpole terminata in P7.
-                            Dario in gara 1 fa subito un'ottima partenza che gli permette di giocare le posizioni che contano, i primi 4 giri li ha conclusi in P4, i giri successivi però, per via del caldo e del gruppo molto agguerrito lo porta più indietro concludendo in P13.
-                            Gara 2 invece si gioca le posizioni dalla P8 alla P10, ma per via di un lungo, perde molto tempo andando sui sassi e si ritrova in basso in classifica in P21.
-
-                            <strong>Christian – Classe 190</strong>
-                            Christian in qualifica ha fatto segnare subito un buon sesto tempo che lo ha qualificato per la superpole, terminata però in P8 per via di qualche errore.
-                            In gara 1 si trova coinvolto dai sorpassi del gruppo iniziale, che fanno perdere il tempo sufficiente a non riuscire a giocarsi le posizioni a cui si puntava, terminando in P9.
-                            In gara 2 si gioca fino alla fine la P5 con il suo gruppo, terminando però in P7.
-
-                            Ringraziamo tutti i membri del team e coloro che hanno lavorato questo weekend, i piloti Dario e Christian, e tutti coloro che ci hanno permesso di essere qui.
-                            🙏 @christian_kamikaze_14, @dario.0514, @fmev.ents, @avfmotorsport_, @lettoflex, @thermaltechnology, @ohvale_italia, @federmoto.it, @motominiws
+                            <p><strong>🏁 Round 2 – Modena</strong></p>
+                            <p>Lo scorso weekend si è concluso il round 2 del CIV Junior Motomini all'Autodromo di Modena.</p>
+                            <p>Il weekend è stato dettato dal caldo che ci ha spinto a risolvere diversi problemi legati alla temperatura.</p>
+                            <p><strong>Dario – Classe 160</strong><br>
+                            Per Dario tutto il sabato è stato molto positivo girando con tempi molto buoni fin dai primi giri, anche senza aver visto la pista per un anno. In qualifica si è aggiudicato il 7 tempo a soli 0.27s dal primo, permettendoli di partecipare alla superpole terminata in P7. Dario in gara 1 fa subito un'ottima partenza che gli permette di giocare le posizioni che contano, i primi 4 giri li ha conclusi in P4, i giri successivi però, per via del caldo e del gruppo molto agguerrito lo porta più indietro concludendo in P13. Gara 2 invece si gioca le posizioni dalla P8 alla P10, ma per via di un lungo, perde molto tempo andando sui sassi e si ritrova in basso in classifica in P21.</p>
+                            <p><strong>Christian – Classe 190</strong><br>
+                            Christian in qualifica ha fatto segnare subito un buon sesto tempo che lo ha qualificato per la superpole, terminata però in P8 per via di qualche errore. In gara 1 si trova coinvolto dai sorpassi del gruppo iniziale, che fanno perdere il tempo sufficiente a non riuscire a giocarsi le posizioni a cui si puntava, terminando in P9. In gara 2 si gioca fino alla fine la P5 con il suo gruppo, terminando però in P7.</p>
+                            <p>Ringraziamo tutti i membri del team e coloro che hanno lavorato questo weekend, i piloti Dario e Christian, e tutti coloro che ci hanno permesso di essere qui.<br>
+                            🙏 @christian_kamikaze_14, @dario.0514, @fmev.ents, @avfmotorsport_, @lettoflex, @thermaltechnology, @ohvale_italia, @federmoto.it, @motominiws</p>
                         </div>
                         <div class="report-gallery">
                             <img src="images/stagione-2026/round-02-modena/1.jpeg" alt="Modena 2026 - foto 1" loading="lazy" />
@@ -309,27 +302,17 @@
                     </button>
                     <div class="round-expand" id="report-viterbo">
                         <div class="report-text">
-                            <strong>🏁 Round 3 – Viterbo</strong>
-
-                            Domenica a Viterbo abbiamo superato la metà campionato CIV Junior 2026.
-
-                            Un weekend dettato dal caldo, dopo un buon venerdì, sia per Dario che per Christian, iniziano le prove ufficiali.
-
-                            Dario in qualifica 1 conclude in P16, Christian in P8, entrambe non si sono migliorati in Q2 a causa del caldo maggiore.
-
-                            Alla sera la sprint race di Dario inizia con un errore in partenza che lo spinge in ultima posizione alla prima curva, costringendolo ad una rimonta che gli permette di concludere in P11.
-
-                            Christian i primi giri della sprint race, perde del tempo a causa di alcuni sorpassi, che non gli permette di giocarsi le prime posizioni anche girando con gli stessi tempi dei primi.
-
-                            Domenica mattina Christian conclude in P8 e Dario finisce una buona gara in rimonta, fino alla P8.
-
-                            Gara 2 Christian finisce in P5, primo del suo gruppo, con tempi a fine gara uguali a quelli dei primi.
-
-                            Dario conclude ancora una buona gara in rimonta, arrivando in P9 sulla linea del traguardo.
-
-                            Vi aspettiamo il prossimo round che sarà ancora all'autodromo di Modena.
-
-                            Ringraziamo tutti i membri del team e coloro che hanno permesso di esserci, i piloti @dario.0514 e @christian_kamikaze_14 per l'impegno, @ohvale_italia, @proracelubrificanticompetition, @federmoto.it, @avfmotorsport_, @fmev.ents, @lettoflex.
+                            <p><strong>🏁 Round 3 – Viterbo</strong></p>
+                            <p>Domenica a Viterbo abbiamo superato la metà campionato CIV Junior 2026.</p>
+                            <p>Un weekend dettato dal caldo, dopo un buon venerdì, sia per Dario che per Christian, iniziano le prove ufficiali.</p>
+                            <p>Dario in qualifica 1 conclude in P16, Christian in P8, entrambe non si sono migliorati in Q2 a causa del caldo maggiore.</p>
+                            <p>Alla sera la sprint race di Dario inizia con un errore in partenza che lo spinge in ultima posizione alla prima curva, costringendolo ad una rimonta che gli permette di concludere in P11.</p>
+                            <p>Christian i primi giri della sprint race, perde del tempo a causa di alcuni sorpassi, che non gli permette di giocarsi le prime posizioni anche girando con gli stessi tempi dei primi.</p>
+                            <p>Domenica mattina Christian conclude in P8 e Dario finisce una buona gara in rimonta, fino alla P8.</p>
+                            <p>Gara 2 Christian finisce in P5, primo del suo gruppo, con tempi a fine gara uguali a quelli dei primi.</p>
+                            <p>Dario conclude ancora una buona gara in rimonta, arrivando in P9 sulla linea del traguardo.</p>
+                            <p>Vi aspettiamo il prossimo round che sarà ancora all'autodromo di Modena.</p>
+                            <p>Ringraziamo tutti i membri del team e coloro che hanno permesso di esserci, i piloti @dario.0514 e @christian_kamikaze_14 per l'impegno, @ohvale_italia, @proracelubrificanticompetition, @federmoto.it, @avfmotorsport_, @fmev.ents, @lettoflex.</p>
                         </div>
                         <div class="report-gallery">
                             <img src="images/stagione-2026/round-03-viterbo/1.jpeg" alt="Viterbo 2026 - foto 1" loading="lazy" />
@@ -361,25 +344,16 @@
                     </button>
                     <div class="round-expand" id="report-modena2">
                         <div class="report-text">
-                            <strong>🏁 Round 4 – Modena</strong>
-
-                            Lo scorso weekend all'autodromo di Modena si è concluso il penultimo round del civ junior 2026.
-
-                            Fin dall'inizio, entrambi i nostri piloti si sono dimostrati subito veloci, nei primi turni di prove libere.
-
-                            Christian purtroppo nelle prove libere è incappato in due cadute che hanno fatto perdere il ritmo dei successivi turni della giornata.
-
-                            In Q1, Dario finisce in P4, ma a mezzo secondo dal primo, a causa di un errore di valutazione, questo tempo non è bastato per rientrare nei primi 10 nella qualifica combinata, risultando 11esimo, non permettendogli di partecipare alla superpole, assegnando l'11esima casella in griglia di partenza.
-
-                            Christian rientra subito nei primi 10 nella qualifica, partecipando alla superpole, che però purtroppo conclude in ultima posizione, partendo nelle gare in P10.
-
-                            Dario conclude gara 1 in P11 a causa della forte usura delle gomme in questa pista, gara 2 invece conclude una bella gara con un'ottima battaglia agli ultimi giri con il suo gruppo, tagliando il traguardo davanti agli altri del suo gruppo in P6.
-
-                            Christian conclude gara 1 P8 e gara 2 in P11.
-
-                            Un weekend con alcuni aspetti positivi e purtroppo alcuni aspetti negativi, ma tutto questo serve come esperienza per il futuro di tutti.
-
-                            Un ringraziamento speciale ai nostri ragazzi Dario e Christian, i loro meccanici, tutti coloro che lavorano per permetterci di essere qui, @ohvale_italia, @proracelubrificanticompetition, @federmoto.it, @belgian_motorcycle_academy, @thermaltechnology, @lettoflex.
+                            <p><strong>🏁 Round 4 – Modena</strong></p>
+                            <p>Lo scorso weekend all'autodromo di Modena si è concluso il penultimo round del civ junior 2026.</p>
+                            <p>Fin dall'inizio, entrambi i nostri piloti si sono dimostrati subito veloci, nei primi turni di prove libere.</p>
+                            <p>Christian purtroppo nelle prove libere è incappato in due cadute che hanno fatto perdere il ritmo dei successivi turni della giornata.</p>
+                            <p>In Q1, Dario finisce in P4, ma a mezzo secondo dal primo, a causa di un errore di valutazione, questo tempo non è bastato per rientrare nei primi 10 nella qualifica combinata, risultando 11esimo, non permettendogli di partecipare alla superpole, assegnando l'11esima casella in griglia di partenza.</p>
+                            <p>Christian rientra subito nei primi 10 nella qualifica, partecipando alla superpole, che però purtroppo conclude in ultima posizione, partendo nelle gare in P10.</p>
+                            <p>Dario conclude gara 1 in P11 a causa della forte usura delle gomme in questa pista, gara 2 invece conclude una bella gara con un'ottima battaglia agli ultimi giri con il suo gruppo, tagliando il traguardo davanti agli altri del suo gruppo in P6.</p>
+                            <p>Christian conclude gara 1 P8 e gara 2 in P11.</p>
+                            <p>Un weekend con alcuni aspetti positivi e purtroppo alcuni aspetti negativi, ma tutto questo serve come esperienza per il futuro di tutti.</p>
+                            <p>Un ringraziamento speciale ai nostri ragazzi Dario e Christian, i loro meccanici, tutti coloro che lavorano per permetterci di essere qui, @ohvale_italia, @proracelubrificanticompetition, @federmoto.it, @belgian_motorcycle_academy, @thermaltechnology, @lettoflex.</p>
                         </div>
                         <div class="report-gallery">
                             <img src="images/stagione-2026/round-04-modena2/1.jpeg" alt="Modena 2 2026 - foto 1" loading="lazy" />
@@ -411,27 +385,17 @@
                     </button>
                     <div class="round-expand" id="report-varano">
                         <div class="report-text">
-                            <strong>🏁 Round 5 – Varano</strong>
-
-                            Ultimo round della stagione 2026 completato ✅.
-
-                            Qualifiche complicate per entrambe i piloti, in Q2 Dario riesce a fare un ottimo tempo 1:19.899 che lo porta in P4 nei risultati combinati tra Q1 e Q2.
-
-                            Christian resta fuori per poco dalla TOP10 non riuscendo a partecipare alla superpole.
-
-                            Dario non si esprime molto bene nella superpole concludendola in P9 partendo quindi in terza fila nelle gare.
-
-                            Christian in gara 1, se la gioca fino alle ultime curve per la leadership del secondo gruppo, terminando in P8, migliorando il suo miglior tempo personale.
-
-                            Dario in gara 1, dopo una buona partenza inizia la rimonta fino ad arrivare alle prime posizioni, una gara fantastica che conclude in P2 in volata, grazie a intelligenti sorpassi all'ultimo giro.
-
-                            Anche gara 2 inizia subito a giocarsi le posizioni davanti, facendo dei tempi ottimi, ma conclude in P4, ma sempre in un gruppo molto compatto.
-
-                            Christian in gara 2 conclude davanti al secondo gruppo, non riuscendo purtroppo a riattaccarsi al primo gruppo per il tempo perso con i sorpassi a inizio gara terminando in P9.
-
-                            Ringraziamo i nostri piloti Christian e Dario, le famiglie dei piloti, tutti coloro che lavorano nel team e che rendono possibile la partecipazione alle gare, @proracelubrificanticompetition, @belgian_motorcycle_academy, motoclub guastalla, @thermaltechnology, @ohvale_italia, @federmoto.it, @bericacaffesrl, @lettoflex.
-
-                            Ci vediamo l'anno prossimo 🚀🚀🚀
+                            <p><strong>🏁 Round 5 – Varano</strong></p>
+                            <p>Ultimo round della stagione 2026 completato ✅.</p>
+                            <p>Qualifiche complicate per entrambe i piloti, in Q2 Dario riesce a fare un ottimo tempo 1:19.899 che lo porta in P4 nei risultati combinati tra Q1 e Q2.</p>
+                            <p>Christian resta fuori per poco dalla TOP10 non riuscendo a partecipare alla superpole.</p>
+                            <p>Dario non si esprime molto bene nella superpole concludendola in P9 partendo quindi in terza fila nelle gare.</p>
+                            <p>Christian in gara 1, se la gioca fino alle ultime curve per la leadership del secondo gruppo, terminando in P8, migliorando il suo miglior tempo personale.</p>
+                            <p>Dario in gara 1, dopo una buona partenza inizia la rimonta fino ad arrivare alle prime posizioni, una gara fantastica che conclude in P2 in volata, grazie a intelligenti sorpassi all'ultimo giro.</p>
+                            <p>Anche gara 2 inizia subito a giocarsi le posizioni davanti, facendo dei tempi ottimi, ma conclude in P4, ma sempre in un gruppo molto compatto.</p>
+                            <p>Christian in gara 2 conclude davanti al secondo gruppo, non riuscendo purtroppo a riattaccarsi al primo gruppo per il tempo perso con i sorpassi a inizio gara terminando in P9.</p>
+                            <p>Ringraziamo i nostri piloti Christian e Dario, le famiglie dei piloti, tutti coloro che lavorano nel team e che rendono possibile la partecipazione alle gare, @proracelubrificanticompetition, @belgian_motorcycle_academy, motoclub guastalla, @thermaltechnology, @ohvale_italia, @federmoto.it, @bericacaffesrl, @lettoflex.</p>
+                            <p>Ci vediamo l'anno prossimo 🚀🚀🚀</p>
                         </div>
                         <div class="report-gallery">
                             <img src="images/stagione-2026/round-05-varano/1.jpeg" alt="Varano 2026 - foto 1" loading="lazy" />
@@ -452,7 +416,6 @@
         </div>
     </section>
 
-    <!-- ===== FOOTER ===== -->
     <footer class="footer" id="contatti">
         <div class="container">
             <span class="footer-brand">FP Corse</span>
@@ -489,11 +452,8 @@
                 window.addEventListener('scroll', function() {
                     if (!ticking) {
                         window.requestAnimationFrame(function() {
-                            if (window.scrollY > 60) {
-                                navbar.classList.add('scrolled');
-                            } else {
-                                navbar.classList.remove('scrolled');
-                            }
+                            if (window.scrollY > 60) { navbar.classList.add('scrolled'); }
+                            else { navbar.classList.remove('scrolled'); }
                             ticking = false;
                         });
                         ticking = true;

@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FP Corse – Squadra corse moto | CIV Junior 2026</title>
     <meta name="description" content="Team italiano di motociclismo, specializzato nella crescita di giovani piloti. Scopri il calendario, i piloti e i risultati del CIV Junior 2026." />
-    <link rel="canonical" href="https://rodeghierof.github.io/fpcorse/" />
+    
+    <!-- Canonical aggiornato al nuovo dominio senza www -->
+    <link rel="canonical" href="https://fpcorse.it/" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,6 +19,17 @@
 
     <!-- Favicon -->
     <link rel="icon" href="images/favicon.png" />
+
+    <!-- Codice per il nome del sito su Google (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "FP Corse",
+      "alternateName": ["FP Corse", "FP Corse Racing Team"],
+      "url": "https://fpcorse.it/"
+    }
+    </script>
 
     <style>
         /* ========== RESET & BASE ========== */
@@ -741,15 +754,6 @@
             }
         }
     </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "FP Corse",
-  "alternateName": ["FP Corse", "FP Corse Racing Team"],
-  "url": "https://www.fpcorse.it/"
-}
-</script>
 </head>
 <body>
 
@@ -789,11 +793,9 @@
                     Passione, velocità e determinazione: il nostro motore.
                 </p>
                 <div class="hero-actions">
-                    <!-- Rimosso il tag <span> per risolvere il bug del click su mobile -->
                     <a href="./Team.html" class="btn-primary">
                         <i class="fas fa-arrow-right"></i> Scopri il team
                     </a>
-                    <!-- Rimosso il tag <span> per risolvere il bug del click su mobile -->
                     <a href="./Calendario.html" class="btn-secondary">
                         <i class="fas fa-calendar-alt"></i> Calendario
                     </a>
