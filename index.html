@@ -594,11 +594,53 @@
             transform: translateY(-3px);
         }
 
+        /* ========== CONTACTS ========== */
+        .contact-section {
+            padding: 3rem 0 2.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            text-align: center;
+        }
+
+        .contact-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(1.3rem, 3vw, 2rem);
+            color: #f0f0f0;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-intro {
+            color: #aaa;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            padding: 0.85rem 1.1rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            color: #f0f0f0;
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .contact-link:hover {
+            border-color: #ff6a00;
+            color: #ff6a00;
+        }
+
         /* ========== FOOTER ========== */
         .footer {
             padding: 2rem 0 1.5rem;
             border-top: 1px solid rgba(255, 255, 255, 0.04);
-            margin-top: 1rem;
             text-align: center;
             color: #666;
             font-size: 0.85rem;
@@ -901,8 +943,26 @@
         </div>
     </section>
 
+    <!-- ===== CONTATTI ===== -->
+    <section class="contact-section" id="contatti" aria-labelledby="contact-title">
+        <div class="container">
+            <h2 class="contact-title" id="contact-title">Contatti</h2>
+            <p class="contact-intro">Per informazioni, contatta Federico Rodeghiero.</p>
+            <div class="contact-details">
+                <a class="contact-link" href="tel:+393420685913">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    <span>+39 342 0685913</span>
+                </a>
+                <a class="contact-link" href="mailto:team@fpcorse.it">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    <span>team@fpcorse.it</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- ===== FOOTER ===== -->
-    <footer class="footer" id="contatti">
+    <footer class="footer">
         <div class="container">
             <span class="footer-brand">FP Corse</span>
             <div class="footer-links">
