@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FP Corse – Squadra corse moto | CIV Junior 2026</title>
-    <meta name="description" content="Team italiano di motociclismo, specializzato nella crescita di giovani piloti. Scopri il calendario, i piloti e i risultati del CIV Junior 2026." />
+    <title>FP Corse | Team motociclismo e CIV Junior</title>
+    <meta name="description" content="FP Corse è un team italiano di motociclismo dedicato alla crescita dei giovani piloti. Scopri il team, il calendario CIV Junior 2027 e le stagioni in pista." />
     
     <!-- Canonical aggiornato al nuovo dominio senza www -->
     <link rel="canonical" href="https://fpcorse.it/" />
@@ -17,19 +17,48 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
 
-    <!-- Favicon -->
-    <link rel="icon" href="images/favicon.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/favicon-512.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 
-    <!-- Codice per il nome del sito su Google (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "FP Corse",
-      "alternateName": ["FP Corse", "FP Corse Racing Team"],
-      "url": "https://fpcorse.it/"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://fpcorse.it/#website",
+          "name": "FP Corse",
+          "alternateName": "FP Corse Racing Team",
+          "url": "https://fpcorse.it/",
+          "inLanguage": "it-IT",
+          "publisher": { "@id": "https://fpcorse.it/#team" }
+        },
+        {
+          "@type": "SportsTeam",
+          "@id": "https://fpcorse.it/#team",
+          "name": "FP Corse",
+          "url": "https://fpcorse.it/",
+          "sport": "Motociclismo",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fpcorse.it/images/logo/logo-fpcorse.png"
+          },
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=100090754430561",
+            "https://www.instagram.com/fpcorse/"
+          ]
+        }
+      ]
     }
     </script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FP Corse" />
+    <meta property="og:title" content="FP Corse | Team motociclismo e CIV Junior" />
+    <meta property="og:description" content="Team italiano di motociclismo dedicato alla crescita dei giovani piloti. Calendario CIV Junior, piloti e stagioni in pista." />
+    <meta property="og:url" content="https://fpcorse.it/" />
+    <meta property="og:image" content="https://fpcorse.it/images/logo/logo-fpcorse.png" />
+    <meta property="og:locale" content="it_IT" />
+    <meta name="twitter:card" content="summary" />
 
     <style>
         /* ========== RESET & BASE ========== */
